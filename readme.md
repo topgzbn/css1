@@ -28,7 +28,9 @@
 | font-style      | 打开或者关闭文本斜体 normal: 将文本设置为普通字体 (将存在的斜体关闭)  italic: 如果当前字体的斜体版本可用，那么文本设置为斜体版本                           |
 | font- weight    | 设置文字粗体大小，normal/bold;或者数字值(100-900之间，常用400和700)                                textdecoration oration |
 | text-decoration | none: 取消文本装饰  underline: 下划线  overline：上划线  line-through：穿过文本的线                                       |
+
 字体简写：font-style font-weight font-size/line-height font-family;
+
 文本布局：
 
 | 属性             | 值                                                          |
@@ -127,6 +129,7 @@ border-width：上右下左(top right bottom left可单独设置)
 border-style：dotted点状  solid实线  dashed虚线等
 
 border-color：十六进制、rgb等...
+
 **圆角边框：**
 border-radius:左上  右上  右下  左下
 补充：
@@ -162,6 +165,7 @@ width和height可以给盒子设置宽高，但是内边距和边框都会导致
 - background: linear-gradient(180deg, pink 0%,  red 100%); 
 - background-image: linear-gradient(180deg, pink  0%, red  100%);
 - background: radial-gradient(180deg, pink 0%,  red 100%); 
+
 使用案例：
 ```css
       /* 渐变背景文字 */
@@ -186,9 +190,10 @@ box-shadow: X 轴偏移量 Y 轴偏移量 模糊半径 扩散半径 颜色
 例： box-shadow: rgba(0, 0, 0, 0.1) 0px 15px 30px;
 ### 3.4.4文字溢出
 单行文字溢出显示省略号： 
-text-overflow: ellipsis; 文字溢出显示省略号 
-white-space: nowrap; 文字不换行 
-overflow: hidden; 元素溢出时隐藏
+- text-overflow: ellipsis; 文字溢出显示省略号 
+- white-space: nowrap; 文字不换行 
+- overflow: hidden; 元素溢出时隐藏
+
 多行行文字溢出显示省略号：
 ```css
     .box{
