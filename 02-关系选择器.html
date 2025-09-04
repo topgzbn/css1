@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关系选择器</title>
+  <style>
+    /* 1. 后代选择器(选择某元素的后代元素，不限层级) */
+    div p{
+      color: rebeccapurple;
+    }
+    /* 2. 子选择器(仅限一层) */
+    div>span{
+      color: red;
+    }
+    /* 3. 相邻选择器(仅相邻的第一个标签元素生效) */
+    span+em{
+      color: blueviolet;
+    }
+    /* 4. 通用兄弟选择器 */
+    h2~p{
+      color: rgb(121, 76, 76);
+    }
+  </style>
+</head>
+<body>
+ <div>
+   <p>后代选择器测试</p>
+   <div>
+    <p>后代选择器测试</p>
+   </div>
+   <span>子选择器测试</span>
+  
+ </div>
+
+ <div>
+  <!-- 相邻选择器 
+   span+em{
+      color: blueviolet;
+    } -->
+      <!-- 相邻选择器 +后面的标签必须与+前面的标签相邻，中间若是夹杂其他标签元素，则不生效 -->
+  <span>相邻选择器测试</span>
+  <em>相邻选择器测试em</em>
+ </div>
+
+ <h2>通用选择器测试</h2>
+  <p>通用选择器测试</p>
+  <p>通用选择器测试</p>
+</body>
+</html>

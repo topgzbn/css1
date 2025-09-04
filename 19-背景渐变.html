@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>背景渐变</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .box {
+      width: 300px;
+      height: 300px;
+      background: linear-gradient(90deg, red 10%, blue 50%);
+    }
+    .text {
+      width: 300px;
+      height: 300px;
+      background: linear-gradient(90deg, red 0%, blue 100%);
+      /* -webkit- 前缀  谷歌浏览器老版本的兼容性写法 */
+      -webkit-background-clip: text;
+      /* 背景裁剪 以文字的形式裁剪 */
+      background-clip: text;
+      /* 文本填充颜色 为透明 */
+      -webkit-text-fill-color: transparent;
+    }
+    .gradient-btn {
+      width: 200px;
+      height: 50px;
+      background: linear-gradient(90deg, red 40%, blue 30%);
+      border: none;
+      color: #fff;
+      font-size: 20px;
+      border-radius: 25px;
+      margin-top: 20px;
+    }
+   
+  </style>
+</head>
+<body>
+  <div class="box">111</div>
+  <div class="text">我是渐变的文字，你喜欢吗？</div>
+  <button class="gradient-btn">搜索</button>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>基础选择器</title>
+  <!-- 
+    基础选择器
+    1. 标签选择器
+    2. id选择器
+    3. 类选择器：
+       多个单词用-连接
+       class属性可以有多类名，中间用空格隔开
+    4. 通配符选择器  *{}
+  -->
+  <style>
+    /* 1. 标签选择器 */
+    div{
+      color: red;
+    }
+    /* 2. id选择器 */
+    #id1{
+      color: blue;
+    }
+    /* 3. 类选择器 */
+    .c1{
+      color: green;
+    }
+    /* 4. 通配符选择器 */
+    *{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+    } 
+    
+  </style>
+</head>
+<body>
+  <div>张三</div>
+  <div>李四</div>
+  <div>王五</div>
+  <div id="id1">赵六</div>
+  <div class="c1">孙七</div>
+  <div class="c1 c2">周八</div>
+  <div class="c1-test">吴九</div>
+</body>
+</html>

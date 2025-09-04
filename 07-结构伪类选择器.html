@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    ul{
+      list-style: none;
+      background-color: aquamarine;
+    }
+    /* 选择第一个元素 */
+    ul li:first-child{
+      background-color: red;
+    }
+    /* 选择最后一个元素 */
+    ul li:last-child{
+      background-color: rgb(201, 192, 255);
+    }   
+    /* 选择偶数元素 */
+    ul li:nth-child(even){
+      background-color: rgb(187, 0, 255);
+    }
+    /* 选择奇数元素 */
+    ul li:nth-child(odd){
+      background-color: rgb(0, 255, 170);
+    }
+     /* 选择第n个元素 */
+    ul li:nth-child(7){
+      background-color: rgb(16, 131, 131);
+    }
+    /* 选择第n个元素的倍数 (3 6 9 )*/ 
+    ul li:nth-child(3n){
+      background-color: rgb(255, 166, 0);
+    }
+    /* 选择第n个元素之前的元素 例:下面这个则是取前三个元素*/
+    ul li:nth-child(-n+3){
+      background-color: rgb(255, 196, 0);
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <ul>
+      <li>111</li>
+      <li>222</li>
+      <li>333</li>
+      <li>444</li>
+      <li>555</li>
+      <li>666</li>
+      <li>777</li>
+      <li>888</li>
+      <li>999</li>
+      <li>1000</li>
+    </ul>
+  </div>
+  
+</body>
+</html>

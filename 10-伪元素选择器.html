@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>伪元素选择器</title>
+  <style>
+    p::first-line{
+      color: rebeccapurple;
+    }
+    p::first-letter{
+      color: red;
+    }
+    textarea::placeholder{
+      color: red;
+    }
+    .box::before{
+      content: '这是一个盒子';
+      color: rgb(119, 104, 84);
+    }
+    .box::after{
+      content: '这是一个盒子';
+      color: rgb(119, 104, 84);
+    }
+   
+  </style>
+</head>
+
+<body>
+  <p>
+    伪元素选择器：
+    1. 伪元素选择器是通过元素的特殊状态来选择元素的。
+    2. 伪元素选择器是通过元素的特殊状态来选择元素的。
+    3. 伪元素选择器是通过元素的特殊状态来选择元素的。
+  </p>
+  <textarea name="" id="" placeholder="请您留言"></textarea>
+  <div class="box">gzbn</div>
+</body>
+
+</html>

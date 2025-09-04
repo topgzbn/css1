@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>盒子阴影</title>
+  <style>
+    .box {
+      width: 200px;
+      height: 200px;
+      background-color: pink;
+      /* 过渡: 属性 时间 */
+      transition: all 0.3s;
+    }
+    .box:hover {
+       /* 盒子阴影 */
+      /* 水平方向 垂直方向 模糊距离 阴影颜色 */
+      box-shadow:  rgb(11, 0, 0) 0px 0px 10px 1px;
+    }
+  
+  </style>
+</head>
+<body>
+  <div class="box">
+    我是一个盒子
+  </div>
+
+  
+</body>
+</html>

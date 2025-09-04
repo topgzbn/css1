@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>属性选择器</title>
+  <style>
+   
+    /* 匹配指定属性值的元素 */
+    [type="password"]{
+      background-color: blue;
+    }
+    /* 匹配以指定字符串开头的元素 */
+    [name^='ho']{
+      margin-left: 200px;
+    }
+    /* 匹配以指定字符串结尾的元素 */
+    [name$='x']{
+      margin-right: 100px;
+    }
+    /* 匹配包含指定字符串的元素 */
+    [value*='nv']{
+      margin-top: 20px;
+    }
+    /* 匹配包含指定属性的元素 */
+    a[class]{
+      color: red;
+    }
+  </style>
+</head>
+<style>
+
+</style>
+<body>
+  <div class="box">
+    账号:<input type="text"><br>
+    密码:<input type="password"><br>
+    爱好:<input type="checkbox" name="hobby" id="">篮球
+       <input type="checkbox" name="hobby" id="">足球<br>
+    性别:<input type="radio" name="sex" value="nan" id="">男<input type="radio" name="sex" value="nv" id="">女<br>
+    提交:<input type="submit"><br>
+      <a href="#" class="font">修改文字颜色</a> <br>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>盒子模型外部</title>
+  <style>
+    [class^="box"]{
+      width: 200px;
+      height: 200px;
+      background-color: pink;
+    }
+    .box1{
+     margin-bottom: 10px;
+    }
+    .box2{
+      background-color: blue;
+    }
+    span{
+      background-color: red;
+      /* 行内元素设置宽高无效；外边距水平方向生效，垂直方向不生效 */
+      margin: 10px 20px;
+      padding: 10px 20px;
+      border: 1px solid #000;
+    }
+  </style>
+</head>
+<body>
+  <!-- 
+  区块元素可以利用marigin:0 auto实现水平居中
+  块级盒子必须设置宽度
+  -->
+  
+  <div class="box1">
+    我是div1
+  </div>
+  <div class="box2">
+    我是div2
+  </div>
+  <span>行内元素</span>
+</body>
+</html>

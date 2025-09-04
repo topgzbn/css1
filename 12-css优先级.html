@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    table{
+      border: 1px solid #000;
+      border-collapse: collapse;
+    }
+    th,td{
+      border: 1px solid #000;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <thead>
+      
+      <tr>
+        <th>选择器类型</th>
+        <th>示例</th>
+        <th>权重</th>
+      </tr>
+    </thead>
+    <tbody>
+       <tr>
+        <td>通配符选择器</td>
+        <td>*</td>
+        <td>0</td>
+      </tr>
+      <tr>
+        <td>类型(标签)选择器</td>
+        <td>p</td>
+        <td>1</td>
+      </tr>
+       <tr>
+        <td>伪类选择器</td>
+        <td>::first-letter</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>类选择器</td>
+        <td>.class</td>
+        <td>10</td>
+      </tr>
+     
+      <tr>
+        <td>属性选择器</td>
+        <td>[attr]</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>伪类选择器</td>
+        <td>:hover</td>
+        <td>10</td>
+      </tr>
+       <tr>
+        <td>ID选择器</td>
+        <td>#id</td>
+        <td>100</td>
+      </tr>
+      <tr>
+        <td>行内样式</td>
+        <td>style=""</td>
+        <td>1000</td>
+      </tr>
+      <tr>
+        <td>!important</td>
+        <td>!important</td>
+        <td>无穷大</td>
+      </tr>
+
+     
+     
+    </tbody>
+  </table>
+  
+</body>
+</html>

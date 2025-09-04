@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    .x{
+      width: 200px;
+      height: 200px;
+      background-color: pink;
+      margin: 0 auto;
+    }
+    .y1{
+      width: 100px;
+      margin-bottom: 17px;
+      background-color: aqua;
+    }
+    .y2{
+      width: 100px;
+      margin-top: 20px;
+      background-color: aqua;
+    }
+  </style>
+</head>
+<body>
+  <!-- 外边距折叠时会取外边距的较大值 -->
+  <div class="x">
+    测试margin: 0 auto水平居中
+  </div>
+
+  <div class="y1">
+    测试外边距折叠
+  </div>
+  <div class="y2">
+    测试外边距折叠
+  </div>
+</body>
+</html>
